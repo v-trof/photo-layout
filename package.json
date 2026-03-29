@@ -1,0 +1,51 @@
+{
+  "name": "qa-learn",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "vd": "vercel dev",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "gallery-manifest": "node scripts/generate-gallery-manifest.mjs",
+    "export:print-image": "node scripts/pdf-to-print-image.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.10.0",
+  "devDependencies": {
+    "@tailwindcss/typography": "^0.5.19",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vercel/node": "^5.5.16",
+    "@vitejs/plugin-react": "^5.1.2",
+    "autoprefixer": "^10.4.23",
+    "pdf-to-img": "^5.0.0",
+    "postcss": "^8.5.6",
+    "sharp": "^0.34.5",
+    "tailwindcss": "^4.1.18",
+    "typescript": "^5.9.3",
+    "vercel": "^50.1.6",
+    "vite": "^7.3.1",
+    "vitest": "^4.0.16"
+  },
+  "dependencies": {
+    "@google/genai": "^1.35.0",
+    "@tailwindcss/vite": "^4.1.18",
+    "firebase": "^12.7.0",
+    "mobx": "^6.15.0",
+    "mobx-react-lite": "^4.1.1",
+    "pdf-lib": "^1.17.1",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "react-markdown": "^10.1.0",
+    "react-popper": "^2.3.0",
+    "remark-gfm": "^4.0.1",
+    "vite-plugin-vercel": "^9.1.1",
+    "zod": "^4.3.5",
+    "zod-to-json-schema": "^3.25.1"
+  }
+}
